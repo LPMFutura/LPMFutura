@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spill The Tea: Sisi Gelap Menfess Kampus | LPM Futura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Gaya Dasar & Warna Masa Depan */
+        :root {
+            --bg-dark: #020617;
+            --neon-blue: #00f0ff;
+            --text-main: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Rajdhani', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Navigasi Simple */
+        .navbar-comic {
+            position: fixed;
+            top: 0; width: 100%;
+            background: rgba(2, 6, 23, 0.9);
+            backdrop-filter: blur(5px);
+            padding: 15px 20px;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 240, 255, 0.2);
+        }
+
+        .navbar-comic a {
+            color: var(--neon-blue);
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .back-btn {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem !important;
+            border: 1px solid var(--neon-blue);
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--neon-blue);
+            color: var(--bg-dark) !important;
+        }
+
+        /* Layout Komik Webtoon Style */
+        .comic-container {
+            max-width: 600px; /* Dibuat sempit seperti format HP/Webtoon */
+            margin: 80px auto 0;
+            background: #000;
+        }
+
+        .comic-panel {
+            position: relative;
+            width: 100%;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efek Parallax */
+            border-bottom: 3px solid var(--neon-blue);
+        }
+
+        /* Overlay gelap agar teks terbaca */
+        .comic-panel::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(2,6,23,0.9) 100%);
+        }
+
+        /* Kotak Teks / Balon Dialog */
+        .comic-text-box {
+            position: relative;
+            z-index: 10;
+            width: 85%;
+            background: rgba(15, 23, 42, 0.85);
+            border: 2px solid var(--neon-blue);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 240, 255, 0.2);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            
+            /* Animasi masuk */
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .comic-text-box.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .comic-text-box h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--neon-blue);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .comic-text-box p {
+            font-size: 1.3rem;
+            line-height: 1.6;
+            letter-spacing: 0.5px;
+        }
+
+        .author-tag {
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 1rem;
+            color: #94a3b8;
+            border-top: 1px solid var(--neon-blue);
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar-comic">
+        <a href="#"><i class="fa-solid fa-house-chimney"></i> FUTURA</a>
+        <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Kembali</a>
+    </nav>
+
+    <main class="comic-container">
+
+        <div class="comic-panel" style="background-image: url('https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?auto=format&fit=crop&w=800&q=80');">
+            <div class="comic-text-box hidden-panel">
+                <h2>SPILL THE TEA ATAU CARI SENSASI?</h2>
+                <p>Pernah nggak sih lagi asyik nongkrong di kantin USM, tiba-tiba HP getar karena ada notif dari akun <em>menfess</em> kampus? Isinya... <em>spill</em> kasus panas yang bikin satu kampus heboh!</p>
+                <span class="author-tag">Story by: Hairul | LPM Futura</span>
+            </div>
+        </div>
+
+        <div class="comic-panel" style="background-image: url('https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80');">
+            <div class="comic-text-box hidden-panel">
+                <p>Nggak bisa dipungkiri, akun anonim tuh kadang jadi <strong>hero</strong>. Dia ngasih ruang aman buat mahasiswa berani <em>speak up</em> soal isu sensitif yang susah banget diomongin secara terang-terangan.</p>
+            </div>
+        </div>
+
+        <div class="comic-panel" style="background-image: url('https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&w=800&q=80');">
+            <div class="comic-text-box hidden-panel">
+                <p>Tapi... kebebasan ini sering banget kebablasan. Dari yang awalnya niat ngasih kritik, malah berubah jadi ajang <em>cyberbullying</em>, nyebar hoaks, sampai doxing kehidupan personal orang lain.<br><br><span style="color: #ff3366; font-weight: bold; font-size: 1.5rem;">NOT COOL, GUYS.</span></p>
+            </div>
+        </div>
+
+        <div class="comic-panel" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80');">
+            <div class="comic-text-box hidden-panel">
+                <h2>MASA DEPAN LITERASI</h2>
+                <p>Sembunyi di balik topeng anonim bukan berarti kita bebas dari etika. Yuk, bangun <strong>budaya</strong> literasi digital dan <strong>pengetahuan</strong> yang lebih baik.</p>
+                <p style="margin-top: 15px;">Ruang publik kampus harus <strong>interaktif</strong>, tapi data dan tanggung jawab tetap nomor satu!</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const panels = document.querySelectorAll('.hidden-panel');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('show');
+                    }
+                });
+            }, { threshold: 0.3 }); // Animasi muncul saat elemen terlihat 30%
+
+            panels.forEach((panel) => observer.observe(panel));
+        });
+    </script>
+</body>
+</html>
